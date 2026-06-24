@@ -1,0 +1,134 @@
+settings:
+  message-prefix: "&7[#407CE1NovaCB&7]"
+  farm-worlds:
+    - farmwelt
+    - farm
+  start-commands:
+    - "tutorial"
+  farmworld-location:
+    world: world
+    x: 0.5
+    y: 64.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+  nether-location:
+    world: world_nether
+    x: 0.5
+    y: 64.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+  end-location:
+    world: world_the_end
+    x: 0.5
+    y: 64.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+  spawn-location:
+    world: world
+    x: 0.5
+    y: 64.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+
+bossbar:
+  color: BLUE
+  style: SOLID
+
+gui:
+  title: "&d&lHilfe Menü"
+  items:
+    starter:
+      material: CHEST
+      name: "&eStarter"
+      lore:
+        - "&7Hole dir dein Starter-Set ab."
+    plot-auto:
+      material: GRASS_BLOCK
+      name: "&aGrundstück claimen"
+      lore:
+        - "&7Klicke, um dir ein GRATIS Plot zu beanspruchen."
+    farmwelt:
+      material: IRON_PICKAXE
+      name: "&bFarmwelt"
+      lore:
+        - "&7Teleportiert dich in die Farmwelt."
+    plot-home:
+      material: OAK_DOOR
+      name: "&6Plot Home"
+      lore:
+        - "&fKlick zum Teleportieren"
+
+sell:
+  title: "&2&lVerkaufen"
+  payout-commands:
+    - "essentials:eco give %player% %amount%"
+  buttons:
+    info:
+      name: "&eVerkaufsübersicht"
+      lore:
+        - "&7Wert: &a%amount%$"
+        - "&7Verkaufbar: &f%sellable_items%"
+        - "&7Nicht verkaufbar: &f%unsellable_items%"
+        - ""
+        - "&8Lege oben deine Items ab."
+    sell:
+      name: "&aAlles verkaufen"
+      lore:
+        - "&7Verkauft alle bepreisten Items"
+        - "&7aus dem oberen Bereich."
+    close:
+      name: "&cSchliessen"
+      lore:
+        - "&7Gibt alle übrigen Items zurück."
+
+steps:
+  starter: "&bGuide &8| &7Hole dir deine Startbelohnung mit &f/starter"
+  claim-plot: "&bGuide &8| &7Beanspruche dein erstes Grundstück mit &f/p auto"
+  return-spawn: "&bGuide &8| &7Kehre mit &f/spawn &7zum Spawn zurück"
+  go-farm: "&bGuide &8| &7Gehe über die Farmwelt-Funktion in die Farmwelt"
+  break-and-sell: "&bGuide &8| &7Baue Dirt oder Grass ab und verkaufe mit &f/sell"
+  break-and-sell-after-mine: "&bGuide &8| &7Verkaufe jetzt deine Items mit &f/sell"
+  return-home: "&bGuide &8| &7Kehre mit &f/p home &7auf dein Grundstück zurück"
+
+messages:
+  started: "&bDein Guide wurde gestartet. Du kannst ihn jederzeit mit &f/tutorial leave &bbeenden."
+  resume: "&bDein Guide läuft weiter. Nutze &f/tutorial leave&b, um ihn abzubrechen."
+  left: "&3Du hast den Guide verlassen."
+  completed: "&bGuide abgeschlossen. Viel Erfolg auf dem Server."
+  step-complete: "&bSchritt abgeschlossen."
+  next-step: "&bDer nächste Schritt wird in der Bossbar angezeigt."
+  spawn-info: "&bAm Spawn findest du Crates und eine AFK-Area."
+  block-mined: "&bPerfekt. Verkaufe den Block bzw. deine Farmwelt-Items jetzt mit &f/sell&b."
+  tutorial-usage: "&7Verwendung: &f/tutorial [leave]"
+  no-active-tutorial: "&3Du hast aktuell kein aktives Tutorial."
+  only-players: "&3Diesen Befehl können nur Spieler verwenden."
+  no-permission: "&3Dafür hast du keine Rechte."
+  spawn-set: "&bDie Spawn-Position wurde gespeichert."
+  spawn-not-set: "&3Es wurde noch keine Spawn-Position gesetzt."
+  spawn-teleported: "&7Du wurdest zum &bSpawn &7teleportiert."
+  sell-empty: "&3Im Verkaufsmenü liegen keine verkaufbaren Items."
+  sell-success: "&bDu hast &f%items% &bItems für &f%amount%$ &bverkauft."
+  sell-unsellable: "&b%items% Items hatten keinen Preis und wurden nicht verkauft."
+  sell-gui-full: "&3Im Verkaufsmenü ist kein Platz mehr."
+  starter-usage: "&7Verwendung: &f/starter [add|remove]"
+  starter-empty: "&3Es sind keine Starter-Items gespeichert."
+  starter-claimed: "&bDu hast dein Starter-Set erhalten."
+  starter-already-claimed: "&3Du hast dein Starter-Set bereits abgeholt."
+  starter-no-item: "&3Du musst ein Item in der Hand halten."
+  starter-item-added: "&bDas Item in deiner Hand wurde zum Starter-Set hinzugefügt."
+  starter-item-removed: "&bDas Item in deiner Hand wurde aus dem Starter-Set entfernt."
+  starter-item-not-found: "&3Dieses Item ist nicht im Starter-Set gespeichert."
+  farmworld-set: "&bDie Farmwelt-Position wurde gespeichert."
+  farmworld-not-set: "&3Es wurde noch keine Farmwelt-Position gesetzt."
+  farmworld-teleported: "&7Du wurdest in die &bFarmwelt &7teleportiert."
+  nether-set: "&bDie Nether-Position wurde gespeichert."
+  nether-not-set: "&3Es wurde noch keine Nether-Position gesetzt."
+  nether-teleported: "&7Du wurdest in den &3Nether &7teleportiert."
+  end-set: "&bDie End-Position wurde gespeichert."
+  end-not-set: "&3Es wurde noch keine End-Position gesetzt."
+  end-teleported: "&7Du wurdest ins &5End &7teleportiert."
+  nav-usage: "&3Verwendung: &f/nav farmwelt|farm|nether|spawn|end"

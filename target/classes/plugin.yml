@@ -1,0 +1,48 @@
+name: AnfangPlugin
+version: "1.0"
+main: me.xNotSMP.anfangPlugin.AnfangPlugin
+api-version: "1.21"
+commands:
+  tutorial:
+    description: Öffnet das Guide-Menü oder beendet das Tutorial
+    usage: /tutorial [leave]
+  starter:
+    description: Holt das Starter-Set oder verwaltet Starter-Items
+    usage: /starter [add|remove]
+  nav:
+    description: Navigation zu Serverzielen
+    usage: /nav farmwelt|farm|nether|spawn|end
+  spawn:
+    description: Teleportiert dich zum gesetzten Spawn
+    usage: /spawn
+  sell:
+    description: Öffnet das Verkaufsmenü
+    usage: /sell
+  setfarmwelt:
+    description: Setzt den Teleportpunkt für die Farmwelt
+    usage: /setfarmwelt
+  setnether:
+    description: Setzt den Teleportpunkt für den Nether
+    usage: /setnether
+  setend:
+    description: Setzt den Teleportpunkt für das End
+    usage: /setend
+  setspawn:
+    description: Setzt den Teleportpunkt für den Spawn
+    usage: /setspawn
+permissions:
+  anfangplugin.starter.admin:
+    description: Darf Starter-Items verwalten
+    default: op
+  anfangplugin.spawn.set:
+    description: Darf den Spawn-Teleportpunkt setzen
+    default: op
+  anfangplugin.farmwelt.set:
+    description: Darf den Farmwelt-Teleportpunkt setzen
+    default: op
+  anfangplugin.nether.set:
+    description: Darf den Nether-Teleportpunkt setzen
+    default: op
+  anfangplugin.end.set:
+    description: Darf den End-Teleportpunkt setzen
+    default: op
